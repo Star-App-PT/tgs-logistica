@@ -7,7 +7,7 @@
 <meta name="description" content="TGS Transporte e Logística: transporte nacional e internacional, distribuição a partir de grandes centros logísticos, mudanças residenciais e empresariais em Portugal.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#12245e; --navy-d:#0c1a47; --blue:#1f45b5; --gold:#e6b23a;
@@ -126,9 +126,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 /* 3 anos seal */
 .id-block{position:relative}
-.seal{position:absolute;right:4%;top:50%;transform:translateY(-50%);width:clamp(110px,11vw,150px);filter:drop-shadow(0 8px 14px rgba(120,80,0,.35));z-index:3}
-.shine{animation:shine 4.5s ease-in-out infinite}
-@keyframes shine{0%,55%{transform:rotate(20deg) translateX(0)}100%{transform:rotate(20deg) translateX(330px)}}
+.seal{position:absolute;right:4%;top:50%;transform:translateY(-50%);width:clamp(110px,11vw,150px);filter:drop-shadow(0 10px 16px rgba(12,26,71,.35));z-index:3}
 .seal svg{width:100%;height:auto;display:block}
 .countries{display:flex;gap:10px;align-items:center;margin:-2% 0 5%;font-weight:600;color:var(--navy);font-size:clamp(13px,1.3vw,16px)}
 .flag{display:inline-block;width:30px;height:20px;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
@@ -218,23 +216,66 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="id-block">
         <div class="seal" aria-label="Selo 3 anos de operação"><svg viewBox="0 0 200 200">
 <defs>
-<linearGradient id="gEdge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4b8"/><stop offset=".25" stop-color="#e8b730"/><stop offset=".5" stop-color="#9c6d0d"/><stop offset=".72" stop-color="#f7d76a"/><stop offset="1" stop-color="#a8770f"/></linearGradient>
-<linearGradient id="gRing" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1a8"/><stop offset=".4" stop-color="#d9a224"/><stop offset=".7" stop-color="#8e620a"/><stop offset="1" stop-color="#f2cc5c"/></linearGradient>
-<radialGradient id="gDisc" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#fff7cf"/><stop offset=".35" stop-color="#f6d468"/><stop offset=".75" stop-color="#d49b1e"/><stop offset="1" stop-color="#a97511"/></radialGradient>
-<linearGradient id="gShine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<clipPath id="cSeal"><polygon points="100.0,2.0 107.8,11.3 117.0,3.5 123.0,14.0 133.5,7.9 137.6,19.3 149.0,15.1 151.0,27.1 163.0,24.9 162.9,37.1 175.1,37.0 172.9,49.0 184.9,51.0 180.7,62.4 192.1,66.5 186.0,77.0 196.5,83.0 188.7,92.2 198.0,100.0 188.7,107.8 196.5,117.0 186.0,123.0 192.1,133.5 180.7,137.6 184.9,149.0 172.9,151.0 175.1,163.0 162.9,162.9 163.0,175.1 151.0,172.9 149.0,184.9 137.6,180.7 133.5,192.1 123.0,186.0 117.0,196.5 107.8,188.7 100.0,198.0 92.2,188.7 83.0,196.5 77.0,186.0 66.5,192.1 62.4,180.7 51.0,184.9 49.0,172.9 37.0,175.1 37.1,162.9 24.9,163.0 27.1,151.0 15.1,149.0 19.3,137.6 7.9,133.5 14.0,123.0 3.5,117.0 11.3,107.8 2.0,100.0 11.3,92.2 3.5,83.0 14.0,77.0 7.9,66.5 19.3,62.4 15.1,51.0 27.1,49.0 24.9,37.0 37.1,37.1 37.0,24.9 49.0,27.1 51.0,15.1 62.4,19.3 66.5,7.9 77.0,14.0 83.0,3.5 92.2,11.3"/></clipPath>
-<path id="sealArc" d="M100,100 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/>
+<linearGradient id="gRim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe7a6"/><stop offset=".3" stop-color="#d9a842"/><stop offset=".55" stop-color="#8c5f17"/><stop offset=".8" stop-color="#f3d48a"/><stop offset="1" stop-color="#b07d26"/></linearGradient>
+<linearGradient id="gRim2" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff3c8"/><stop offset=".5" stop-color="#c8963a"/><stop offset="1" stop-color="#f6dc96"/></linearGradient>
+<radialGradient id="gNavy" cx=".5" cy=".35" r=".75"><stop offset="0" stop-color="#4a63a8"/><stop offset=".45" stop-color="#1c2f6e"/><stop offset="1" stop-color="#0a1440"/></radialGradient>
+<linearGradient id="gLeaf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d2"/><stop offset=".45" stop-color="#e9c46f"/><stop offset="1" stop-color="#a87423"/></linearGradient>
+<linearGradient id="gTxt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4cc"/><stop offset=".55" stop-color="#e2b759"/><stop offset="1" stop-color="#b8862e"/></linearGradient>
+<linearGradient id="gGloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<path id="arcTop" d="M21,100 a79,79 0 0,1 158,0"/>
+<path id="arcBot" d="M11,100 a89,89 0 0,0 178,0"/>
+<clipPath id="cDisc"><circle cx="100" cy="100" r="66"/></clipPath>
 </defs>
-<polygon points="100.0,2.0 107.8,11.3 117.0,3.5 123.0,14.0 133.5,7.9 137.6,19.3 149.0,15.1 151.0,27.1 163.0,24.9 162.9,37.1 175.1,37.0 172.9,49.0 184.9,51.0 180.7,62.4 192.1,66.5 186.0,77.0 196.5,83.0 188.7,92.2 198.0,100.0 188.7,107.8 196.5,117.0 186.0,123.0 192.1,133.5 180.7,137.6 184.9,149.0 172.9,151.0 175.1,163.0 162.9,162.9 163.0,175.1 151.0,172.9 149.0,184.9 137.6,180.7 133.5,192.1 123.0,186.0 117.0,196.5 107.8,188.7 100.0,198.0 92.2,188.7 83.0,196.5 77.0,186.0 66.5,192.1 62.4,180.7 51.0,184.9 49.0,172.9 37.0,175.1 37.1,162.9 24.9,163.0 27.1,151.0 15.1,149.0 19.3,137.6 7.9,133.5 14.0,123.0 3.5,117.0 11.3,107.8 2.0,100.0 11.3,92.2 3.5,83.0 14.0,77.0 7.9,66.5 19.3,62.4 15.1,51.0 27.1,49.0 24.9,37.0 37.1,37.1 37.0,24.9 49.0,27.1 51.0,15.1 62.4,19.3 66.5,7.9 77.0,14.0 83.0,3.5 92.2,11.3" fill="url(#gEdge)" stroke="#8a5d08" stroke-width="1"/>
-<circle cx="100" cy="100" r="82" fill="url(#gRing)" stroke="#fff1b0" stroke-width="1.5"/>
-<circle cx="100" cy="100" r="76" fill="none" stroke="#7a5408" stroke-width=".8" stroke-dasharray="1.5 3"/>
-<text font-family="Poppins,sans-serif" font-size="12.5" font-weight="700" fill="#6b4806"><textPath href="#sealArc" textLength="410" lengthAdjust="spacing">TGS LOGÍSTICA ★ 3 ANOS ★ TGS LOGÍSTICA ★ 3 ANOS ★</textPath></text>
-<circle cx="100" cy="100" r="55" fill="url(#gDisc)" stroke="#8e620a" stroke-width="1.5"/>
-<circle cx="100" cy="100" r="50" fill="none" stroke="#fff3bf" stroke-width="1" opacity=".8"/>
-<text x="100" y="108" text-anchor="middle" font-family="Poppins,sans-serif" font-size="54" font-weight="800" fill="#6b4806" stroke="#fff1b0" stroke-width=".6">3</text>
-<text x="100" y="128" text-anchor="middle" font-family="Poppins,sans-serif" font-size="16" font-weight="800" letter-spacing="2" fill="#6b4806">ANOS</text>
-<text x="100" y="142" text-anchor="middle" font-family="Poppins,sans-serif" font-size="8.5" font-weight="700" letter-spacing="1" fill="#6b4806">DE OPERAÇÃO</text>
-<g clip-path="url(#cSeal)"><rect class="shine" x="-120" y="-20" width="70" height="240" fill="url(#gShine)" transform="rotate(20 100 100)"/></g>
+<circle cx="100" cy="100" r="98" fill="url(#gRim)"/>
+<circle cx="100" cy="100" r="95" fill="none" stroke="#fff1c4" stroke-width="1" opacity=".8"/>
+<circle cx="100" cy="100" r="70" fill="url(#gRim2)"/>
+<text font-family="Cinzel,Georgia,serif" font-size="14" font-weight="700" letter-spacing="2" fill="#6e4a10"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">TGS LOGÍSTICA</textPath></text>
+<text font-family="Cinzel,Georgia,serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#6e4a10"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">PORTUGAL • ESPANHA</textPath></text>
+<circle cx="100" cy="100" r="66" fill="url(#gNavy)" stroke="#7a5212" stroke-width="1.5"/>
+<g fill="url(#gLeaf)">
+<ellipse cx="81.5" cy="157.1" rx="9.0" ry="3.8" transform="rotate(-20 81.5 157.1) translate(8.1 0)"/>
+<ellipse cx="81.5" cy="157.1" rx="9.0" ry="3.8" transform="rotate(56 81.5 157.1) translate(8.1 0)"/>
+<ellipse cx="67.3" cy="150.3" rx="8.6" ry="3.6" transform="rotate(-5 67.3 150.3) translate(7.7 0)"/>
+<ellipse cx="67.3" cy="150.3" rx="8.6" ry="3.6" transform="rotate(71 67.3 150.3) translate(7.7 0)"/>
+<ellipse cx="55.4" cy="140.1" rx="8.1" ry="3.4" transform="rotate(10 55.4 140.1) translate(7.3 0)"/>
+<ellipse cx="55.4" cy="140.1" rx="8.1" ry="3.4" transform="rotate(86 55.4 140.1) translate(7.3 0)"/>
+<ellipse cx="46.5" cy="127.2" rx="7.7" ry="3.2" transform="rotate(25 46.5 127.2) translate(6.9 0)"/>
+<ellipse cx="46.5" cy="127.2" rx="7.7" ry="3.2" transform="rotate(101 46.5 127.2) translate(6.9 0)"/>
+<ellipse cx="41.3" cy="112.5" rx="7.2" ry="3.0" transform="rotate(40 41.3 112.5) translate(6.5 0)"/>
+<ellipse cx="41.3" cy="112.5" rx="7.2" ry="3.0" transform="rotate(116 41.3 112.5) translate(6.5 0)"/>
+<ellipse cx="40.1" cy="96.9" rx="6.8" ry="2.8" transform="rotate(55 40.1 96.9) translate(6.1 0)"/>
+<ellipse cx="40.1" cy="96.9" rx="6.8" ry="2.8" transform="rotate(131 40.1 96.9) translate(6.1 0)"/>
+<ellipse cx="42.9" cy="81.5" rx="6.3" ry="2.6" transform="rotate(70 42.9 81.5) translate(5.7 0)"/>
+<ellipse cx="42.9" cy="81.5" rx="6.3" ry="2.6" transform="rotate(146 42.9 81.5) translate(5.7 0)"/>
+<ellipse cx="49.7" cy="67.3" rx="5.8" ry="2.5" transform="rotate(85 49.7 67.3) translate(5.3 0)"/>
+<ellipse cx="49.7" cy="67.3" rx="5.8" ry="2.5" transform="rotate(161 49.7 67.3) translate(5.3 0)"/>
+<ellipse cx="59.9" cy="55.4" rx="5.4" ry="2.3" transform="rotate(100 59.9 55.4) translate(4.9 0)"/>
+<ellipse cx="59.9" cy="55.4" rx="5.4" ry="2.3" transform="rotate(176 59.9 55.4) translate(4.9 0)"/>
+<path d="M85.5,158.2 A60,60 0 0,1 64.7,51.5" fill="none" stroke="url(#gLeaf)" stroke-width="2"/>
+<ellipse cx="118.5" cy="157.1" rx="9.0" ry="3.8" transform="rotate(124 118.5 157.1) translate(8.1 0)"/>
+<ellipse cx="118.5" cy="157.1" rx="9.0" ry="3.8" transform="rotate(200 118.5 157.1) translate(8.1 0)"/>
+<ellipse cx="132.7" cy="150.3" rx="8.6" ry="3.6" transform="rotate(109 132.7 150.3) translate(7.7 0)"/>
+<ellipse cx="132.7" cy="150.3" rx="8.6" ry="3.6" transform="rotate(185 132.7 150.3) translate(7.7 0)"/>
+<ellipse cx="144.6" cy="140.1" rx="8.1" ry="3.4" transform="rotate(94 144.6 140.1) translate(7.3 0)"/>
+<ellipse cx="144.6" cy="140.1" rx="8.1" ry="3.4" transform="rotate(170 144.6 140.1) translate(7.3 0)"/>
+<ellipse cx="153.5" cy="127.2" rx="7.7" ry="3.2" transform="rotate(79 153.5 127.2) translate(6.9 0)"/>
+<ellipse cx="153.5" cy="127.2" rx="7.7" ry="3.2" transform="rotate(155 153.5 127.2) translate(6.9 0)"/>
+<ellipse cx="158.7" cy="112.5" rx="7.2" ry="3.0" transform="rotate(64 158.7 112.5) translate(6.5 0)"/>
+<ellipse cx="158.7" cy="112.5" rx="7.2" ry="3.0" transform="rotate(140 158.7 112.5) translate(6.5 0)"/>
+<ellipse cx="159.9" cy="96.9" rx="6.8" ry="2.8" transform="rotate(49 159.9 96.9) translate(6.1 0)"/>
+<ellipse cx="159.9" cy="96.9" rx="6.8" ry="2.8" transform="rotate(125 159.9 96.9) translate(6.1 0)"/>
+<ellipse cx="157.1" cy="81.5" rx="6.3" ry="2.6" transform="rotate(34 157.1 81.5) translate(5.7 0)"/>
+<ellipse cx="157.1" cy="81.5" rx="6.3" ry="2.6" transform="rotate(110 157.1 81.5) translate(5.7 0)"/>
+<ellipse cx="150.3" cy="67.3" rx="5.8" ry="2.5" transform="rotate(19 150.3 67.3) translate(5.3 0)"/>
+<ellipse cx="150.3" cy="67.3" rx="5.8" ry="2.5" transform="rotate(95 150.3 67.3) translate(5.3 0)"/>
+<ellipse cx="140.1" cy="55.4" rx="5.4" ry="2.3" transform="rotate(4 140.1 55.4) translate(4.9 0)"/>
+<ellipse cx="140.1" cy="55.4" rx="5.4" ry="2.3" transform="rotate(80 140.1 55.4) translate(4.9 0)"/>
+<path d="M114.5,158.2 A60,60 0 0,0 135.3,51.5" fill="none" stroke="url(#gLeaf)" stroke-width="2"/>
+</g>
+<text x="100" y="101" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-size="46" font-weight="700" fill="url(#gTxt)" stroke="#6e4a10" stroke-width=".5">3</text>
+<text x="100" y="121" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-size="17" font-weight="700" letter-spacing="1" fill="url(#gTxt)">ANOS</text>
+<text x="100" y="135" text-anchor="middle" font-family="Cinzel,Georgia,serif" font-size="7.5" font-weight="700" letter-spacing="1" fill="url(#gTxt)">DE OPERAÇÃO</text>
+<g clip-path="url(#cDisc)"><path d="M30,40 Q100,20 170,40 L170,95 Q100,70 30,105 Z" fill="url(#gGloss)"/></g>
 </svg></div>
         <div class="countries"><span class="flag"><svg viewBox="0 0 30 20"><rect width="12" height="20" fill="#046a38"/><rect x="12" width="18" height="20" fill="#da291c"/><circle cx="12" cy="10" r="4.2" fill="#ffe000"/><circle cx="12" cy="10" r="2.6" fill="#da291c"/><rect x="10.9" y="8.4" width="2.2" height="3.2" rx=".4" fill="#fff"/></svg></span>Portugal<span class="flag"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/></svg></span>Espanha</div>
         <div class="contact-lines">
